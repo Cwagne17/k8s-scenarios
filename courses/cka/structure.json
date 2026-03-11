@@ -1,0 +1,10 @@
+{
+  "title": "CKA Scenarios",
+  "description": "Killercoda-compatible Certified Kubernetes Administrator practice scenarios",
+  "items": [
+    {
+      "path": "cluster-architecture/rbac-debug-01",
+      "title": "RBAC Debug 01"
+    }
+  ]
+}
